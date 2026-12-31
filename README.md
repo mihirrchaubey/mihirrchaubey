@@ -28,7 +28,7 @@
 |---|---|
 | **[gnn-from-scratch](https://github.com/mihirrchaubey/gnn-from-scratch)** | GCN, GraphSAGE, GAT and message passing built from basic NumPy and PyTorch operations, with maths derivations and tests |
 | **[ComputerVision](https://github.com/mihirrchaubey/ComputerVision)** | Experiments on image transformations, morphology, texture features and image registration |
-| **[math-for-ml](https://github.com/mihirrchaubey/math-for-ml)** | Notes on the maths behind machine learning (just started) |
+| **[math-for-ml](https://github.com/mihirrchaubey/math-for-ml)** | Notes on the maths behind machine learning |
 
 ---
 
